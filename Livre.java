@@ -2,6 +2,7 @@ public classe Livre{
     private String titre;
     private String auteur;
     private String isbn;
+    private boolean disponible;
 
     public Livre(String titre,string auteur, String isbn){
 
@@ -9,6 +10,7 @@ public classe Livre{
     this.titre = titre;
     this.auteur = auteur;
     this.isbn = isbn;
+    this.disponible = true //par defaut un livre est disponible
     }
 
     // Getters
@@ -23,6 +25,14 @@ public classe Livre{
     public String getIsbn(){
         return isbn;
     }
+
+    public boolean isDisponible(){
+        return disponible;
+    }
+    public void setDisponible(boolean disponible){
+        this.disponible =disponible;
+    }
+
 
     //Annotation
     @Override
