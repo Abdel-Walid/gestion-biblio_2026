@@ -1,0 +1,23 @@
+#Fichier compilés
+*.class
+# Fichiers d'archives
+*.jar
+*.war
+*.ear
+
+# Dossiers de build
+build/
+target/
+bin/
+out/
+
+# Fichiers IDE
+.idea/
+*.iml
+.vscode/
+.sttings/
+.classpath/
+.project/
+
+# Logs
+*.log
