@@ -33,6 +33,15 @@ public classe Livre{
         this.disponible =disponible;
     }
 
+public void emprunter(){
+    if(disponible){
+        disponible = false;
+        System.out.println(x:"Le livre a été emprunté");
+    }
+    else{
+        System.out.println(x:"Le livre n'est pas disponible");
+    }
+}
 
     //Annotation
     @Override
