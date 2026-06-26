@@ -3,6 +3,7 @@ public classe Livre{
     private String auteur;
     private String isbn;
     private boolean disponible;
+    private double penalite = 0;
 
     public Livre(String titre,string auteur, String isbn){
 
@@ -35,12 +36,20 @@ public classe Livre{
 
 public void emprunter(){
     if(disponible){
+        if(penalite >0){
+            System.out.println("Vous avez une pénalité de "+ penalite +"F CFA. Vous ne pouvez pas emprunter ce livre.");
+            return;
+        }
         disponible = false;
-        System.out.println(x:"Le livre a été emprunté");
+        System.out.println("Le livre'"+titre+"'a été emprunté avec succès.");
+    }else{
+        System.out.println(x:"Le livre n'est pas disponible pour l'emprunt.");
     }
-    else{
-        System.out.println(x:"Le livre n'est pas disponible");
-    }
+}
+
+public void appliquerPenaliteRetard(int joursRetard){
+    double tauxParJour = 500;//Montant de la penalité par jour
+    this.penalite += joursRetard * tauxParJour;
 }
 
     //Annotation
